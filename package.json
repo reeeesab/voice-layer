@@ -1,0 +1,17 @@
+{
+  "name": "voice-layer",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node src/server.js"
+  },
+  "dependencies": {
+    "@deepgram/sdk": "^3.4.0",
+    "@supabase/supabase-js": "^2.49.1",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "openai": "^4.80.0",
+    "ws": "^8.17.0"
+  }
+}
